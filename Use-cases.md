@@ -8,3 +8,7 @@ To import a PDF from Browser, we need to
 > PDF in Browser $\rightarrow$ Zotero Connector $\rightarrow$ Logseq (by pressing `ctrl+alt+e`)
 
 # Case 2: import multiple items from Zotero
+# Case 3: search
+In the search panel, one can use combination of keywords like 
+* `thesis Alice` : usually it gives the thesis of Alice (with an itemtype `thesis`)
+
