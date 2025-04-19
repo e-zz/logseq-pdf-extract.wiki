@@ -1,5 +1,3 @@
-# Template Properties Documentation for README.md
-
 ## Template Properties
 
 When using the template feature, you can include any of the following placeholders to insert Zotero metadata in your notes:
