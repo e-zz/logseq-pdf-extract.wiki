@@ -14,7 +14,7 @@ When using the template feature, you can include any of the following placeholde
 | `{{title}}` | The title of the item with '@' prefix | `@Journal Article Title` |
 | `{{original-title}}` | The original title without the '@' prefix | Journal Article Title |
 | `{{ref}}` | Page reference to the Zotero entry | `[[@ Journal Article Title]]` |
-| `{{alias}}` | Citation key (if enabled in settings) | `[[smith2023]]` |
+| `{{citationKey}}` | Citation key | `smith2023` |
 | `{{item-type}}` | The type of Zotero item | `[[journal article]]` |
 | `{{authors}}` | List of authors formatted as tags | `[[John Smith]], [[Jane Doe]]` |
 | `{{date}}` | Publication date | `2023-10-01` |
