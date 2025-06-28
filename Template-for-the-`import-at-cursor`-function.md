@@ -23,6 +23,15 @@ When using the template feature, you can include any of the following placeholde
 | `{{pdfButton}}` | Button to open PDF attachment | `{{pdf /path/to/file.pdf filename}}` |
 | `{{links}}` | Links to the item in Zotero | `[Local library](zotero://select/library/items/ITEMKEY)` |
 
+For example, `{{citationKey}} {{ref}} {{pdfButton}}` will give you a string inserted at cursor like
+```
+newton2022 [[@Optik]] {{zotero-linked-file "newton_2022_optik.pdf"}}
+```
+Also, use comma to add a fallback key in case a key is missing, e.g., `{{citationKey:authors}} {{ref}} {{pdfButton}}`
+```
+[[Issac Newton]] [[@Optik]] {{zotero-linked-file "newton_2022_optik.pdf"}}
+```
+At maximum one fallback key is allowed.
 
 
 ### Additional Properties
